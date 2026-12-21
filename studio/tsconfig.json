@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["dom", "ES2022"], "module": "Preserve", "moduleResolution": "bundler",
+    "jsx": "preserve", "strict": true, "skipLibCheck": true, "noEmit": true, "isolatedModules": true
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "dist"]
+}
