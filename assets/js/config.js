@@ -14,7 +14,7 @@
    - Een leeg veld in Sanity laat de tekst/foto uit de HTML staan.
    ========================================================= */
 window.RMN_CONFIG = {
-  projectId: "7qeyzarh",
+  projectId: "tag9nehn",
   dataset: "production",
   apiVersion: "2025-02-19",
   studioUrl: "https://retailmerken-studio.vercel.app",
