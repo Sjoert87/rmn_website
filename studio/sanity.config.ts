@@ -8,7 +8,7 @@ const SINGLETONS = ['homepage']
 export default defineConfig({
   name: 'default',
   title: 'Retailmerken Nederland',
-  projectId: '7qeyzarh',
+  projectId: 'tag9nehn',
   dataset: 'production',
   plugins: [
     structureTool({
